@@ -1,0 +1,40 @@
+cff-version: 1.2.0
+message: "If you use this paper or the programs, please cite them as below. The obstruction inside the region is due to A. D. Helfer, arXiv:gr-qc/9602060 and arXiv:hep-th/9908011."
+title: "Instantaneously geometric modular flow of a free scalar field on a spacelike slice needs an umbilic edge in dimension D >= 4"
+authors:
+  - family-names: Canli
+    given-names: Arhan
+    affiliation: Quantavane
+    email: arhan@quantavane.com
+date-released: 2026-12-24
+version: "1.0"
+license: CC-BY-4.0
+repository-code: "https://github.com/arhancanli/quantavane-modular-flow-edge"
+preferred-citation:
+  type: article
+  title: "Instantaneously geometric modular flow of a free scalar field on a spacelike slice needs an umbilic edge in dimension D >= 4"
+  authors:
+    - family-names: Canli
+      given-names: Arhan
+      affiliation: Quantavane
+  year: 2026
+  url: "https://github.com/arhancanli/quantavane-modular-flow-edge"
+references:
+  - type: article
+    title: "Generalized entropy for general subregions in quantum gravity"
+    authors:
+      - family-names: Jensen
+        given-names: Kristan
+      - family-names: Sorce
+        given-names: Jonathan
+      - family-names: Speranza
+        given-names: Antony J.
+    year: 2023
+    url: "https://arxiv.org/abs/2306.01837"
+  - type: article
+    title: "The Hamiltonians of linear quantum fields: I. Existence theory for scalar fields"
+    authors:
+      - family-names: Helfer
+        given-names: Adam D.
+    year: 1999
+    url: "https://arxiv.org/abs/hep-th/9908011"
