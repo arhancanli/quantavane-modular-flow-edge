@@ -1,6 +1,6 @@
 # Geometric modular flow of free fields needs an umbilic edge: consequences for crossed products of subregions
 
-**Arhan Canli** (Quantavane). Preprint, version 2.1, 24 December 2026: [`paper/main.pdf`](paper/main.pdf). Not peer reviewed.
+**Arhan Canli** (Quantavane). Preprint, version 2.2, 24 December 2026: [`paper/main.pdf`](paper/main.pdf). Not peer reviewed.
 
 Full title: *Instantaneously geometric modular flow of free fields needs an umbilic edge in dimension D ≥ 4: consequences for crossed products of subregions*. Theorems 1 to 12 are those of version 1.0; Theorems A to F are new.
 
@@ -16,8 +16,8 @@ Everything is assumed smooth up to the edge.
 
 **Theorem.** In the static patch of de Sitter space, D = 3 and 4, such states exist for many vector fields.
 
-## Version 2.1
-One sentence on earlier work about gravitons is corrected (Section 1.2). Theorems, proofs and programs are those of version 2.0.
+## Versions 2.1 and 2.2
+One sentence on earlier work about gravitons is corrected (Section 1.2). Version 2.1 still said too strongly what De Vuyst, Eccles, Hoehn and Kirklin ([arXiv:2411.19931](https://arxiv.org/abs/2411.19931)) argue in Section 7.1. Theorems, proofs and programs are those of version 2.0.
 
 ## New in version 2.0
 All statements are about free fields and data that are smooth up to the edge.
