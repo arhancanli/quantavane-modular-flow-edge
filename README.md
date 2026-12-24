@@ -1,6 +1,6 @@
 # Geometric modular flow of free fields needs an umbilic edge: consequences for crossed products of subregions
 
-**Arhan Canli** (Quantavane). Preprint, version 2.3, 24 December 2026: [`paper/main.pdf`](paper/main.pdf). Not peer reviewed.
+**Arhan Canli** (Quantavane). Preprint, version 2.4, 24 December 2026: [`paper/main.pdf`](paper/main.pdf). Not peer reviewed.
 
 Full title: *Instantaneously geometric modular flow of free fields needs an umbilic edge in dimension D ≥ 4: consequences for crossed products of subregions*. Theorems 1 to 12 are those of version 1.0; Theorems A to F are new.
 
@@ -15,6 +15,10 @@ Everything is assumed smooth up to the edge.
 **Corollary.** In Minkowski space there is no such state for any region whose compact smooth edge has a component that is not a round sphere, whatever improvement term is used. For the minimal stress tensor there is none for round balls either; there the conformal improvement term repairs the failure, as is known from Hislop and Longo.
 
 **Theorem.** In the static patch of de Sitter space, D = 3 and 4, such states exist for many vector fields.
+
+## Version 2.4
+
+A sign in the explanation after Definition 14 (Section 9) is corrected: the flow of the generator maps W(F) to W(T_{-t}F), not to W(T_tF). The two readings differ by the reflection t → -t of the clock. No definition, statement or proof has changed.
 
 ## Version 2.3
 
