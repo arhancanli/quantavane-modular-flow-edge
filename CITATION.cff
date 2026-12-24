@@ -1,18 +1,18 @@
 cff-version: 1.2.0
 message: "If you use this paper or the programs, please cite them as below. The obstruction inside the region is due to A. D. Helfer, arXiv:gr-qc/9602060 and arXiv:hep-th/9908011."
-title: "Instantaneously geometric modular flow of a free scalar field on a spacelike slice needs an umbilic edge in dimension D >= 4"
+title: "Instantaneously geometric modular flow of free fields needs an umbilic edge in dimension D >= 4: consequences for crossed products of subregions"
 authors:
   - family-names: Canli
     given-names: Arhan
     affiliation: Quantavane
     email: arhan@quantavane.com
 date-released: 2026-12-24
-version: "1.0"
+version: "2.0"
 license: CC-BY-4.0
 repository-code: "https://github.com/arhancanli/quantavane-modular-flow-edge"
 preferred-citation:
   type: article
-  title: "Instantaneously geometric modular flow of a free scalar field on a spacelike slice needs an umbilic edge in dimension D >= 4"
+  title: "Instantaneously geometric modular flow of free fields needs an umbilic edge in dimension D >= 4: consequences for crossed products of subregions"
   authors:
     - family-names: Canli
       given-names: Arhan

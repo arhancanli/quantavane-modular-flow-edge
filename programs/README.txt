@@ -1,5 +1,5 @@
-Programs for "Instantaneously geometric modular flow of a free scalar field on a spacelike slice needs an umbilic edge in
-dimension D >= 4" (Arhan Canli, Quantavane), version 1.0
+Programs for "Instantaneously geometric modular flow of free fields needs an umbilic edge in dimension D >= 4: consequences for
+crossed products of subregions" (Arhan Canli, Quantavane), version 2.0. Programs 1 to 4 are those of version 1.0.
 https://github.com/arhancanli/quantavane-modular-flow-edge
 
 Python 3.9 or newer with sympy (1, 2), numpy (3, 4) and scipy (4): python3 -m pip install numpy scipy sympy
@@ -24,3 +24,13 @@ and an exit code different from zero. ./run_and_check.sh COMMAND runs a program 
    (a, P) on a grid removes the response. Control: for the round edge a = -1/2, P = 1 removes it as the cut-off goes away.
 
 The proofs do not depend on the programs.
+
+5. python3 check_maxwell.py     exact, standard library only
+   Lemma 20 (helicity projections at rational momenta). Independently, in position space: the first-order change of the vacuum
+   two-point functions under a quadratic lapse and a shift on a bent slice vanishes exactly for multiples of the unit matrix (D = 4).
+   The same for D = 3 and 5, where no quadratic lapse is allowed. Controls: diag(1,0,0); a wrong density weight.
+
+6. python3 check_null.py        floating point and exact, standard library only
+   Section 13: the squared distance on a light sheet of a curved surface, the angular part of the Fourier transform (17) for d = 2,
+   the variable tau_k and its Schwarzian derivative, invariance for a cone. Controls: the distance without the mixed term; M in place
+   of its inverse; a sheet with shear.

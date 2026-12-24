@@ -29,3 +29,7 @@ jobs:
         run: ./run_and_check.sh python3 ball_waves.py
       - name: The limit problem at the edge in D = 4, floating point, with controls
         run: ./run_and_check.sh python3 edge_response.py
+      - name: Maxwell field (Section 11), exact, with controls
+        run: ./run_and_check.sh python3 check_maxwell.py
+      - name: Light sheets (Section 13), with controls
+        run: ./run_and_check.sh python3 check_null.py
